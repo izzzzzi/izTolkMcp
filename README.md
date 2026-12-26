@@ -19,6 +19,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-izzzzzi-iztolkmcp-a8644736/badge.svg)](https://www.tensorblock.co/mcp/servers/github-izzzzzi-iztolkmcp-a8644736)
+
 ---
 
 ## 📖 Overview
